@@ -1,0 +1,1 @@
+This page is to demonstrate how to add test cases into Zephyr.
