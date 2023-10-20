@@ -4,13 +4,24 @@ This page is to demonstrate how to add test cases into Zephyr.
 
 Login to JIRA here: https://jira.michelin.com/jra/secure/Dashboard.jspa 
 
-## Creating a Test Cycle
-
-1. Once JIRA is opened, click on **'Tests'** at the top of the page.
+## Create a Test Version/Test bucket
+1. Once JIRA is open, click on **'Tests'** at the top of the page.
 2. Click on **'Plan Test Cycle'**.
 3. The 'Cycle Summary' page will open.
-4. Beside the test bucket you will use, click on the 3 dots.
-5. Click on **'Create Cycle' **.
+4. In the menu on the left-hand side of the page, click on **'Project Settings'** located at the bottom.
+5. When 'Project Settings' opens, click on **'Versions'**.
+6. In the **'Version Name'** field, give it a name. 
+7. To the right, click on the **'Add'** button. 
+
+
+
+## Creating a Test Cycle
+
+1. Click on **'Tests'** at the top of the page.
+2. Click on **'Plan Test Cycle'**.
+3. The 'Cycle Summary' page will open.
+4. Beside the 'Version' or test bucket you will use, click on the 3 dots.
+5. Click on **'Create Cycle'**.
 6. The 'Create New Cycle' box will appear.
 7. Be sure the correct test bucket is in the Version field.
 8. Add a 'Name' for the test that will be uploaded.
