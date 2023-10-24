@@ -1,5 +1,11 @@
 This page is to demonstrate how to add test cases into Zephyr.
 
+# Table of Contents
+1. [Login to JIRA](#login-to-jira)
+2. [Create a Test Version/Test bucket](#create-a-test-versiontest-bucket)
+3. [Creating a Test Cycle](#creating-a-test-cycle)
+4. [Adding Test to Test Cycle](#adding-test-to-test-cycle)
+
 ## Login to JIRA
 
 Login to JIRA here: https://jira.michelin.com/jra/secure/Dashboard.jspa 
