@@ -43,6 +43,8 @@ Login to JIRA here: https://jira.michelin.com/jra/secure/Dashboard.jspa
 8. Add a 'Name' for the test that will be uploaded.
 9. Click Save.
 
+![]( https://github.com/jamaaldawkins1/technical-documentation/blob/main/create%20new%20cycle%20box.png)
+
 
 ## Adding Test to Test Cycle
 
