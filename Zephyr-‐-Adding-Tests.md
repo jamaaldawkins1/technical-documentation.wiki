@@ -18,8 +18,7 @@ Login to JIRA here: https://jira.michelin.com/jra/secure/Dashboard.jspa
 
 5. When 'Project Settings' opens, click on **'Versions'**.
 
-![](https://github.com/jamaaldawkins1/technical-documentation/blob/main/version%20button.png)
-
+![](https://github.com/jamaaldawkins1/technical-documentation/blob/main/version%20button2.png)
 
 6. In the **'Version Name'** field, give it a name. 
 7. To the right, click on the **'Add'** button. 
