@@ -41,6 +41,9 @@ Login to JIRA here: https://jira.michelin.com/jra/secure/Dashboard.jspa
 
 1. Click on **'Tests'** at the top of the page.
 2. Click on **'Plan Test Cycle'**.
+
+![](https://github.com/jamaaldawkins1/technical-documentation/blob/main/Go%20to%20Tests.png)
+
 3. The 'Cycle Summary' page will open.
 4. Beside the 'Version' or test bucket you will use, click on the 3 dots.
 5. Click on **'Create Cycle'**.
