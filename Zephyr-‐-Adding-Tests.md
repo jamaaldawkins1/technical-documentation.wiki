@@ -61,7 +61,7 @@ Login to JIRA here: https://jira.michelin.com/jra/secure/Dashboard.jspa
 
 ## Adding Test to Test Cycle
 
-1. Click on the arrow to the left of the test bucket you created the new test cycle in.
+1. Navigate to the new test Version and click on the arrow to the left of the Version name to display the test cycle.
 2. Click on the 3 dots to the right of the test cycle you created.
 3. Select **'Add Tests'**
 
