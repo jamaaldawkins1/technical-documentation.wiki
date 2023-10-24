@@ -60,3 +60,4 @@ Login to JIRA here: https://jira.michelin.com/jra/secure/Dashboard.jspa
 
 
 5. In the **'Test'** field, add the tests to the test cycle.
+6. Once all the desired tests are added, click on the 'Add' button.
