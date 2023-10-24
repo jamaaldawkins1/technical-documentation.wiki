@@ -10,7 +10,6 @@ Login to JIRA here: https://jira.michelin.com/jra/secure/Dashboard.jspa
 3. The 'Cycle Summary' page will open.
 4. In the menu on the left-hand side of the page, click on **'Project Settings'** located at the bottom.
 
-(https://github.com/jamaaldawkins1/technical-documentation/blob/main/proj%20settings.png)
 
 5. When 'Project Settings' opens, click on **'Versions'**.
 6. In the **'Version Name'** field, give it a name. 
