@@ -53,7 +53,7 @@ Login to JIRA here: https://jira.michelin.com/jra/secure/Dashboard.jspa
 
 6. The 'Create New Cycle' box will appear.
 7. Be sure the correct test bucket is in the Version field.
-8. Add a 'Name' for the test that will be uploaded.
+8. Add a 'Name' for the test that will be uploaded. **_The other fields are optional._**
 9. Click Save.
 
 ![]( https://github.com/jamaaldawkins1/technical-documentation/blob/main/create%20new%20cycle%20box.png)
